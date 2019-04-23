@@ -1,0 +1,1 @@
+This article aims to introduce the basics of YOLOv3 (You-Look-Only-Once version 3) neural network. 
